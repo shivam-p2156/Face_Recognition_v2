@@ -24,15 +24,3 @@ python main.py
 ## Default Login
 - Username: admin
 - Password: admin123
-
-## Project Division (2 Members)
-
-### Member 1
-- Registration module (face_engine.py)
-- Attendance marking (attendance tab)
-- Database design (database.py)
-
-### Member 2
-- Analytics charts (analytics.py)
-- Excel/CSV export (exporter.py)
-- Reports tab + Admin tab (gui.py)
